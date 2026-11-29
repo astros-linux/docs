@@ -3,6 +3,8 @@ title: "Our own package repo & patched Flatpak for COSMIC applets"
 date: 2026-11-29
 ---
 
+import { Aside } from '@astrojs/starlight/components';
+
 ![custom-repo-flatpak](../../../assets/custom-repo-flatpak.png)
 
 AstrOS now has its own [package repository](https://code.astros-linux.org/AstrOS/-/packages?q=&type=arch).
@@ -28,9 +30,16 @@ COSMIC's fields were [added upstream](https://github.com/flatpak/flatpak/pull/69
 in October, but haven't made it into a Flatpak release yet. Even the
 release from last week doesn't include it.
 
-So AstrOS now ships Flatpak 1.18.6-1.2 with [that fix backported](https://code.astros-linux.org/AstrOS/repo/src/branch/main/packages/flatpak/cosmic-applet-keys.patch), including a few
-additional fields needed to run some other applets that didn't work with
-just the first patch.
+So AstrOS now ships Flatpak 1.18.6-1.2 with [that fix backported](https://code.astros-linux.org/AstrOS/repo/src/branch/main/packages/flatpak/cosmic-applet-keys.patch),
+including a few additional fields needed to run some other applets that
+didn't work with just the first patch.
+
+<Aside type="caution">
+  One of them, `X-HostWaylandDisplay`, gives an applet a privileged, unsandboxed
+  Wayland connection. Applets like [workspace icons](https://github.com/crocodile/cosmic-ext-applet-workspace-icons) need it to see your windows
+  and workspaces, but it also allows screen capture and typing into other apps.
+  **Only add Flatpak applets you trust to your panel.**
+</Aside>
 
 You only need to [update](/astros/updating/) to the latest build. If you already
 installed an applet as a Flatpak, reinstall it once so its desktop file
