@@ -28,14 +28,34 @@ boot (in the initrd). Don't leave it out.
 
 1. Reboot.
 2. When the systemd-boot menu appears, select the other image entry. If the menu
-   does not appear on its own, hold <kbd>Space</kbd> during boot to force it.
-3. Press <kbd>Enter</kbd> to boot the selected entry.
+   does not appear on its own, hold <kbd>`Space`</kbd> during boot to force it.
+3. Press <kbd>`Enter`</kbd> to boot the selected entry.
 
 To confirm which build you landed on:
 
 ```sh
 cat /etc/os-release
 ```
+
+## Why is the boot logo stretched?
+
+Your firmware starts the boot menu in a resolution that doesn't match your
+monitor, and the monitor stretches it to fill the screen. Which resolution is
+used, and which ones are available, depends on your hardware.
+
+<Steps>
+
+1. Reboot.
+
+2. In the systemd-boot menu, press <kbd>`r`</kbd> until the menu and logo are no
+   longer stretched.
+
+3. Press <kbd>`Enter`</kbd> to boot.
+
+</Steps>
+
+The setting is saved, so you only need to do this once. Press <kbd>`R`</kbd> in
+the menu to reset it.
 
 ## Why doesn't my recovery key work?
 
