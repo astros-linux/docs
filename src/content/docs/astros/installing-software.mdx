@@ -35,3 +35,28 @@ updatectl disable --now <feature>
 
 sudo rm /var/lib/extensions/<feature_version.raw>
 ```
+
+## Brew
+
+For cli tools you can't get as a Flatpak or don't want in a Distrobox, you
+can use [Homebrew](https://brew.sh/). It is only second-class supported and not
+sandboxed, so prefer the methods above.
+
+AstrOS ships with [brew-proxy](https://codeberg.org/HastD/brew-proxy), which runs
+Homebrew under a dedicated `linuxbrew` user and handles permissions through
+Polkit.
+
+Install Homebrew with:
+
+```sh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+<Aside type="caution">
+- Don't add Homebrew to your `PATH`, even if the installer tells you to. AstrOS
+  already does this and keeps system binaries first, so Homebrew can't override
+  system packages.
+
+- After installing, reboot so brew-proxy can finish the setup.
+
+</Aside>
