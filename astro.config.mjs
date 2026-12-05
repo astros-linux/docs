@@ -25,7 +25,6 @@ export default defineConfig({
         { icon: 'reddit', label: 'Reddit', href: 'https://www.reddit.com/r/AstrOS_Linux' },
         { icon: 'fluxer', label: 'Fluxer', href: 'https://fluxer.gg/VnbpjhmZ' },
         { icon: 'discord', label: 'Discord', href: 'https://discord.gg/f38pGadC2a' },
-        { icon: 'matrix', label: 'Matrix', href: 'https://matrix.to/#/%23general:astros-linux.org' },
         { icon: 'github', label: 'GitHub', href: 'https://github.com/astros-linux/AstrOS' },
         { icon: 'forgejo', label: 'Forgejo', href: 'https://code.astros-linux.org/AstrOS/AstrOS' }
       ],

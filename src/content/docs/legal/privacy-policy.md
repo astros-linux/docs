@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 ---
 
-*Last updated: 2026-09-19*
+*Last updated: 2026-12-06*
 
 **The short version:** AstrOS ships no telemetry added by us, no analytics, and no crash
 reporting. The operating system contacts our infrastructure only when *you* or *auto-update*
@@ -15,7 +15,7 @@ We are not interested in your data.
 
 AstrOS is committed to protecting your privacy. This Privacy Policy outlines how
 we collect, use, disclose, and safeguard your information when you visit our
-website and use our services (Forgejo, Matrix, similar).
+website and use our services (Forgejo, similar).
 
 ## 2. Controller
 
@@ -71,8 +71,7 @@ a legitimate interest.
 ## 5. Cookies
 
 No analytics, advertising, or tracking cookies, and no third-party scripts. Forgejo
-and PocketID set a session cookie once you log in, and your Matrix client stores
-login and encryption keys locally in your browser. These are strictly necessary, so
+and PocketID set a session cookie once you log in. These are strictly necessary, so
 we ask for no cookie consent.
 
 ## 6. Accounts and community services
@@ -83,15 +82,10 @@ you can register and login.
 
 - Forgejo (username, email, credentials, public activity, IPs, git commit metadata)
 - PocketID (provided name, username, email, credentials, IPs)
-- Matrix (localpart, display name, messages, uploaded media, device list, IPs)
 - AstrOS Homepage (IPs and user-agent in logs)
 
 **Legal basis:** Art. 6(1)(b) GDPR. Providing this data is not a legal requirement,
 but it is necessary to hold an account. AstrOS itself and our Sites need no account.
-
-Our Matrix server has federation enabled, which means your messages
-and public profile are copied to other servers whose operators
-are independent data controllers. We cannot recall, correct, or delete those copies.
 
 ## 7. Recipients and transfers abroad
 
@@ -99,7 +93,6 @@ We do not sell, rent, or trade personal data. Data is disclosed to:
 
 - **Hetzner Online GmbH** (Germany) — processor, hosting
 - **Cloudflare, Inc.** (USA/global) — processor, downloads
-- **Other Matrix homeservers** (various countries) — independent controllers
 
 ## 8. Retention
 
@@ -107,7 +100,7 @@ We do not sell, rent, or trade personal data. Data is disclosed to:
 | --- | --- |
 | Logs (all services) | 30 days |
 | Account data | until you delete your account |
-| Messages | permanent (due to federation) |
+| Messages | permanent |
 | Git commit author name and email | permanent |
 | Backups | 90 days |
 
