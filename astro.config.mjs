@@ -55,8 +55,9 @@ export default defineConfig({
         {
           label: 'Guides',
           items: [
-            { slug: "guides/installing-in-a-vm" },
+            { slug: "guides/tpm2-pin" },
             { slug: "guides/key-rotation" },
+            { slug: "guides/installing-in-a-vm" },
             { slug: "guides/dualboot-with-windows" }
           ]
         },

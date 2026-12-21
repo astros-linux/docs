@@ -1,0 +1,29 @@
+---
+title: "Require a PIN to unlock your disk at boot"
+---
+
+import { Steps } from '@astrojs/starlight/components';
+import { Aside } from '@astrojs/starlight/components';
+
+Require a PIN on every boot, in addition to the TPM.
+
+<Aside type="caution">You will need your recovery key during enrollment.</Aside>
+
+<Steps>
+
+1. Replace your current TPM enrollment and set a PIN:
+
+   ```sh
+   sudo systemd-cryptenroll --wipe-slot tpm2 --tpm2-device auto --tpm2-pcrs=7 --tpm2-public-key-policyref=initrd --tpm2-with-pin=yes /dev/disk/by-label/luks-AstrOS-root
+   ```
+
+   `--tpm2-public-key-policyref=initrd` makes the key unlock only during early
+   boot (in the initrd). Don't leave it out.
+
+2. Reboot.
+
+</Steps>
+
+<Aside>If you don't use a US keyboard layout, you may want to avoid `y`, `z` and symbols like `-` in your PIN. They can be [in a different position](/astros/troubleshooting/#why-doesnt-my-recovery-key-work) during boot.</Aside>
+
+To remove the PIN, [re-enroll the TPM](/astros/troubleshooting/#how-to-re-enroll-the-tpm).
