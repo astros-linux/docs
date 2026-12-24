@@ -29,3 +29,6 @@ cd installer
 ```
 
 Tip: build inside an Arch Linux distrobox with `sudo ../tools/mkosi/bin/mkosi` (needs `python`).
+
+Tip: use `sudo chown -R 1000:1000 mkosi.output && unzstd mkosi.output/AstrOS_*_x86-64.raw.zst && qemu-img resize mkosi.output/AstrOS_*_x86-64.raw +50G`
+to make the image qemu import ready.
